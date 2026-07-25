@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+body {
+  margin: 0;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
